@@ -162,7 +162,7 @@ const CONFIG = {
     gsap.to(".about__img--b", { yPercent: 10, ease: "none", scrollTrigger: { trigger: ".about", start: "top bottom", end: "bottom top", scrub: true } });
 
     // hero: video gently pushes in as you scroll away
-    gsap.fromTo(".hero__stage", { scale: 1.05 }, { scale: 1.12, ease: "none", scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true } });
+    gsap.fromTo(".hero__stage", { scale: small ? 1 : 1.05 }, { scale: small ? 1.04 : 1.12, ease: "none", scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true } });
     // ---------- 3D layer ----------
     const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
     gsap.set(".hero__stage", { transformPerspective: 1400 });
