@@ -3,373 +3,222 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hifzurrahman — Founder, AdHabits · Business Growth Advisor</title>
-<meta name="description" content="Hifzurrahman is the founder of AdHabits and a business growth advisor. Strategy, content, Meta Ads, video, design, web development and UI/UX under one roof.">
-<meta name="theme-color" content="#050505">
-<meta property="og:title" content="Hifzurrahman — Founder, AdHabits">
-<meta property="og:description" content="Strategy. Content. Ads. Tech. One partner for growth.">
-<meta property="og:image" content="assets/rahman.jpg">
-<link rel="icon" href="assets/icon-lime.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<title>Hifzur Rahman (Rahman) | Meta Ads Specialist · Founder of AdHabits · Dubai</title>
+<meta name="description" content="Hifzur Rahman (Rahman), founder of AdHabits. Meta Ads that bring real customers, plus the websites, content, AI ads and strategy around them. Based in Dubai.">
+<meta property="og:title" content="Hifzur Rahman (Rahman) | Founder of AdHabits">
+<meta property="og:description" content="Meta Ads that bring real customers, not just clicks.">
+<meta property="og:image" content="assets/img/poster_loop.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/InstrumentSerif-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="is-locked">
 
-<!-- ============ NAV ============ -->
-<header class="nav" id="nav">
-  <a href="#top" class="mono" aria-label="Hifzurrahman, home">Hifzurrahman<span>.</span></a>
-  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
-  <nav class="nav-links">
-    <a href="#story">About</a>
-    <a href="#company">AdHabits</a>
-    <a href="#services">Services</a>
-    <a href="#work">Work</a>
-    <a href="#faq">FAQ</a>
-  </nav>
-  <button class="btn btn-lime sm" data-open-form>Let's talk</button>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
-</header>
-<div class="mobile-menu" id="mobileMenu" hidden>
-  <a href="#story">About</a><a href="#company">AdHabits</a><a href="#services">Services</a><a href="#work">Work</a><a href="#faq">FAQ</a>
-  <button class="btn btn-lime" data-open-form>Book a growth call</button>
+<!-- ============ GATE ============ -->
+<div id="gate" class="gate" aria-label="Welcome">
+  <div class="gate__inner">
+    <img class="gate__logo" src="assets/img/logo.svg" alt="AdHabits">
+    <p class="gate__line"><span>Hifzur Rahman</span> · Founder, AdHabits · Dubai</p>
+    <button id="enterBtn" class="btn btn--lime gate__btn" type="button">
+      Enter the office
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="gate__hint">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+      Sound on for the best experience
+    </p>
+  </div>
 </div>
 
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#top" class="nav__logo" aria-label="Back to top"><img src="assets/img/logo.svg" alt="AdHabits"></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#meta">Meta Ads</a><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a>
+  </nav>
+  <a href="#contact" class="btn btn--ghost btn--sm nav__cta">Let's talk</a>
+</header>
+
 <main id="top">
-
 <!-- ============ HERO ============ -->
-<section class="hero" id="hero">
-  <div class="hero-back" aria-hidden="true"><span>GROWTH</span></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy" id="heroCopy">
-      <p class="hero-meta"><span class="dot"></span> Founder of AdHabits &nbsp;·&nbsp; Jaipur, India</p>
-      <h1 class="hero-name" aria-label="Hifzurrahman"><span class="chars" aria-hidden="true">Hifzur</span><span class="chars serif" aria-hidden="true">rahman</span></h1>
-      <p class="hero-role">Business growth advisor for brands that want <em>predictable</em> customers, not lucky months.</p>
-      <p class="hero-sub">I bring strategy, content, Meta Ads, design and web under one roof, and build the system that turns attention into leads, and leads into revenue.</p>
-      <div class="hero-ctas">
-        <button class="btn btn-lime lg" data-open-form>Book a growth call <span class="arr">→</span></button>
-        <a class="link-under" href="#work">See my work</a>
-      </div>
-      <dl class="hero-stats">
-        <div><dt>Ad spend managed</dt><dd data-count="50" data-prefix="₹" data-suffix="L+">₹50L+</dd></div>
-        <div><dt>Affiliates scaled</dt><dd data-count="250" data-suffix="+">250+</dd></div>
-        <div><dt>Best ROAS</dt><dd data-count="8" data-suffix="x">8x</dd></div>
-      </dl>
-      <p class="fine">Results differ for every business and depend on offer, budget and execution.</p>
+<section id="hero" class="hero">
+  <div class="hero__stage">
+    <video id="introV" class="hero__video" playsinline preload="auto" poster="assets/img/poster_office.jpg"></video>
+    <video id="loopV" class="hero__video hero__video--loop" playsinline muted loop preload="auto" poster="assets/img/poster_loop.jpg"></video>
+    <div class="hero__shade"></div>
+    <div class="hero__controls">
+      <button id="skipBtn" class="chip" type="button">Skip intro</button>
+      <button id="replayBtn" class="chip" type="button" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Replay intro
+      </button>
+      <button id="soundBtn" class="chip chip--icon" type="button" aria-label="Mute">
+        <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>
+        <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9l5 6M21 9l-5 6"/></svg>
+      </button>
     </div>
+  </div>
+  <div class="hero__copy glass">
+    <p class="eyebrow hero__eyebrow"><span class="dot"></span>Meta Ads Specialist · Dubai</p>
+    <h1 class="hero__name">Hifzur Rahman</h1>
+    <p class="hero__aka">Known as <b>Rahman</b> · Founder, AdHabits</p>
+    <p class="hero__tag serif">I turn Meta Ads into <em>qualified customers.</em></p>
+    <div class="hero__btns">
+      <a class="btn btn--lime js-wa" href="#contact">WhatsApp me</a>
+      <a class="btn btn--ghost" href="#work">See my work</a>
+    </div>
+  </div>
+  <a href="#meta" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
 
-    <div class="hero-stage" id="heroStage">
-      <div class="hero-3d" id="hero3d">
-        <div class="plate plate-2" aria-hidden="true"><img src="assets/icon-lime.svg" alt=""></div>
-        <div class="plate plate-1" aria-hidden="true"></div>
-        <figure class="hero-photo">
-          <img src="assets/rahman.jpg" alt="Hifzurrahman, founder of AdHabits" width="934" height="1176">
-          <i class="glare" aria-hidden="true"></i>
-          <figcaption><span>Hifzurrahman</span><span>Founder, AdHabits</span></figcaption>
-        </figure>
-        <div class="badge-3d" aria-hidden="true"><b>3+ yrs</b><span>running Meta Ads</span></div>
+<!-- ============ 01 META ADS ============ -->
+<section id="meta" class="section meta">
+  <div class="meta__pin">
+    <div class="meta__copy">
+      <p class="eyebrow"><span class="num">01</span> Meta Ads · Snapchat Ads</p>
+      <h2 class="h2 reveal">Leads that <em>qualify</em> themselves.</h2>
+      <p class="lead reveal">Most Dubai businesses send ad traffic straight to WhatsApp and get "price please?" messages. I build a funnel that filters people before they ever reach you, so your team only talks to buyers with a budget.</p>
+      <div class="stats">
+        <div class="stat"><b class="serif"><span class="js-count" data-to="15">0</span> Cr+</b><span>Ad spend managed (₹)</span></div>
+        <div class="stat"><b class="serif"><span class="js-count" data-to="4">0</span>+ yrs</b><span>Running paid ads</span></div>
+        <div class="stat"><b class="serif">Meta + Snap</b><span>Platforms I run</span></div>
       </div>
+    </div>
+    <div class="funnel" aria-label="3-step qualification funnel">
+      <div class="funnel__step" data-step="0"><span class="funnel__n">1</span><div><b>Meta Ads</b><small>High-intent audiences, not random reach</small></div></div>
+      <div class="funnel__arrow"></div>
+      <div class="funnel__step" data-step="1"><span class="funnel__n">2</span><div><b>Landing Page</b><small>One clear offer, built to convert</small></div></div>
+      <div class="funnel__arrow"></div>
+      <div class="funnel__step" data-step="2"><span class="funnel__n">3</span><div><b>Filter Form</b><small>Budget, timeline, location: asked upfront</small></div></div>
+      <div class="funnel__arrow"></div>
+      <div class="funnel__step funnel__step--win" data-step="3"><span class="funnel__n">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Qualified Lead</b><small>Only serious buyers reach your WhatsApp</small></div></div>
+      <div class="funnel__bar"><i></i></div>
     </div>
   </div>
 </section>
 
 <!-- ============ MARQUEE ============ -->
-<section class="marquee" aria-label="Services">
-  <div class="mq-skew" id="mqSkew"><div class="mq-track">
-    <span>Growth Strategy</span><i>/</i><span>Content Strategy</span><i>/</i><span>Meta Ads</span><i>/</i><span>Video Editing</span><i>/</i><span>Graphic Design</span><i>/</i><span>Web Development</span><i>/</i><span>UI / UX</span><i>/</i>
-    <span>Growth Strategy</span><i>/</i><span>Content Strategy</span><i>/</i><span>Meta Ads</span><i>/</i><span>Video Editing</span><i>/</i><span>Graphic Design</span><i>/</i><span>Web Development</span><i>/</i><span>UI / UX</span><i>/</i>
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Meta Ads</span><span>Snapchat Ads</span><span>Websites</span><span>UI/UX</span><span>Content</span><span>AI Ads</span><span>Video Editing</span><span>Graphic Design</span><span>Copywriting</span><span>Strategy</span>
+    <span>Meta Ads</span><span>Snapchat Ads</span><span>Websites</span><span>UI/UX</span><span>Content</span><span>AI Ads</span><span>Video Editing</span><span>Graphic Design</span><span>Copywriting</span><span>Strategy</span>
   </div>
 </div>
-</section>
 
-<!-- ============ STORY ============ -->
-<section class="sec story" id="story">
-  <div class="wrap">
-    <div class="sec-label reveal"><span>01</span> The founder</div>
-    <h2 class="big-statement" data-scrub>I don't sell services. I build <em>growth systems</em> that keep working after the campaign ends.</h2>
-
-    <div class="story-grid">
-      <figure class="story-media" data-tilt-in>
-        <img src="assets/photo-work.jpg" alt="Hifzurrahman working from a cafe in Jaipur" loading="lazy" width="1080" height="1920">
-        <figcaption>Most of AdHabits was built from tables like this one.</figcaption>
-      </figure>
-      <div class="story-copy">
-        <p class="reveal">I'm <b>Hifzurrahman</b>, founder of <b>AdHabits</b>, based in Jaipur. I started with nothing but reels and a handful of buyers. No agency, no team, no playbook.</p>
-        <p class="reveal">So I built the playbook myself. I learned Meta Ads campaign by campaign, mistake by mistake, until the numbers started to make sense. Then I started doing it for others.</p>
-        <p class="reveal">Today AdHabits is a full team and platform. We've helped <b>250+ affiliates</b> scale and managed <b>₹50L+ in ad spend</b>. Every client gets the same system we use ourselves.</p>
-        <ol class="timeline">
-          <li class="reveal"><span class="t-dot"></span><b>The start</b><p>Reels, 3 buyers and a lot of curiosity.</p></li>
-          <li class="reveal"><span class="t-dot"></span><b>The skill</b><p>Mastered Meta Ads: hooks, pixels, funnels and scaling.</p></li>
-          <li class="reveal"><span class="t-dot"></span><b>18 months later</b><p>₹50L+ in ad spend managed for clients.</p></li>
-          <li class="reveal"><span class="t-dot on"></span><b>Now</b><p>AdHabits: a team of specialists and a growth platform.</p></li>
-        </ol>
-      </div>
-    </div>
+<!-- ============ 02 SERVICES ============ -->
+<section id="services" class="section services">
+  <div class="section__head">
+    <p class="eyebrow"><span class="num">02</span> What I do</p>
+    <h2 class="h2 reveal">Everything your ads <em>need</em> to work.</h2>
+    <p class="lead reveal">Ads are only as good as what they point to. I build the whole system under one roof.</p>
+  </div>
+  <div class="grid">
+    <article class="tilt card card--main"><span class="card__n">01</span><h3>Meta Ads</h3><p>Facebook &amp; Instagram campaigns built around a qualification funnel. My strongest skill.</p></article>
+    <article class="tilt card"><span class="card__n">02</span><h3>Snapchat Ads</h3><p>Reach younger Gulf audiences where they actually spend time.</p></article>
+    <article class="tilt card"><span class="card__n">03</span><h3>Website Development</h3><p>Fast landing pages and sites made to turn clicks into enquiries.</p></article>
+    <article class="tilt card"><span class="card__n">04</span><h3>UI/UX Design</h3><p>Clear layouts that guide a visitor to one action.</p></article>
+    <article class="tilt card"><span class="card__n">05</span><h3>Business Strategy</h3><p>Offer, pricing and funnel planned before a single dirham is spent.</p></article>
+    <article class="tilt card"><span class="card__n">06</span><h3>Content Creation</h3><p>Reels and posts that build trust between your ads.</p></article>
+    <article class="tilt card"><span class="card__n">07</span><h3>AI Content &amp; AI Ads</h3><p>3D avatars, AI video and ad creatives produced in days, not weeks.</p></article>
+    <article class="tilt card"><span class="card__n">08</span><h3>Video Editing</h3><p>Beat-synced, subtitled edits with motion graphics.</p></article>
+    <article class="tilt card"><span class="card__n">09</span><h3>Graphic Design</h3><p>Ad creatives, thumbnails and brand visuals.</p></article>
+    <article class="tilt card"><span class="card__n">10</span><h3>Copywriting</h3><p>Hooks, ad copy and landing-page words that sell.</p></article>
   </div>
 </section>
 
-
-<!-- ============ COMPANY ============ -->
-<section class="sec company" id="company">
-  <div class="wrap">
-    <div class="sec-label reveal"><span>02</span> The company</div>
-    <div class="co-card" data-tilt-in>
-      <div class="co-head">
-        <img src="assets/logo-dark.svg" alt="AdHabits" class="co-logo" width="1022" height="309">
-        <p class="co-tag">We run the ads. <em>You close the deals.</em></p>
-      </div>
-      <div class="co-body">
-        <div class="co-text">
-          <h3>A Meta Ads service and growth platform, built by people who live inside Ads Manager.</h3>
-          <p>AdHabits runs Meta Ads for affiliate marketers and growing brands. Every client gets a landing page in their own name, Meta Pixel tracking, leads delivered straight to WhatsApp, and a private dashboard that shows every lead, every rupee and the next step.</p>
-          <ul class="co-steps">
-            <li><b>01</b> Landing page in your name</li>
-            <li><b>02</b> Meta Pixel from day one</li>
-            <li><b>03</b> Ads on your budget</li>
-            <li><b>04</b> Leads on WhatsApp, instantly</li>
-          </ul>
-          <div class="co-platform">
-            <span>Inside the platform:</span>
-            <i>Ads Calendar</i><i>Guide Book</i><i>Mentorship Courses</i><i>Weekly Live Classes</i><i>Insta Growth</i><i>Our Channels</i><i>Support</i>
-          </div>
-          <button class="btn btn-lime" data-open-form data-service="AdHabits Meta Ads service">Work with AdHabits <span class="arr">↗</span></button>
-        </div>
-        <figure class="co-photo">
-          <img src="assets/team-all.webp" alt="The AdHabits team at work" loading="lazy">
-        </figure>
-      </div>
+<!-- ============ 03 WORK ============ -->
+<section id="work" class="section work">
+  <div class="work__pin">
+    <div class="section__head work__head">
+      <p class="eyebrow"><span class="num">03</span> Work</p>
+      <h2 class="h2 reveal">Reels I <em>made</em>.</h2>
+      <p class="lead reveal">Scripted, generated and edited end to end: 3D avatar, voice, motion graphics and sound.</p>
+    </div>
+    <div class="work__track">
+      <figure class="reel"><div class="reel__phone"><video muted loop playsinline preload="none" poster="assets/img/reel_hinglish_metaads_reel.jpg" data-src="assets/video/reel_hinglish_metaads_reel.mp4"></video></div><figcaption><b>Meta Ads Funnel</b><span>Hinglish · 3D avatar · motion graphics</span></figcaption></figure>
+      <figure class="reel"><div class="reel__phone"><video muted loop playsinline preload="none" poster="assets/img/reel_debut_reel.jpg" data-src="assets/video/reel_debut_reel.mp4"></video></div><figcaption><b>Dubai Debut</b><span>Beat-cut · subtitles · logo animation</span></figcaption></figure>
+      <figure class="reel"><div class="reel__phone"><video muted loop playsinline preload="none" poster="assets/img/reel_trend_reel.jpg" data-src="assets/video/reel_trend_reel.mp4"></video></div><figcaption><b>Trend Reel</b><span>Text-led edit</span></figcaption></figure>
+      <figure class="reel"><div class="reel__phone"><video muted loop playsinline preload="none" poster="assets/img/reel_mood_reel.jpg" data-src="assets/video/reel_mood_reel.mp4"></video></div><figcaption><b>Mood Reel</b><span>Cinematic grade · single shot</span></figcaption></figure>
+      <figure class="reel"><div class="reel__phone"><video muted loop playsinline preload="none" poster="assets/img/reel_goal_reel.jpg" data-src="assets/video/reel_goal_reel.mp4"></video></div><figcaption><b>Goal Reel</b><span>Quote edit</span></figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ============ SERVICES ============ -->
-<section class="sec services" id="services">
-  <div class="wrap">
-    <div class="sec-label reveal"><span>03</span> What I do</div>
-    <h2 class="sec-title reveal-words">Seven skills. <em>One growth partner.</em></h2>
-    <p class="sec-sub reveal">Most businesses hire five freelancers who never talk to each other. You get one strategy, executed end to end.</p>
-
-    <div class="svc-stack" id="svcStack">
-      <article class="svc-card" style="--i:0"><div class="svc-in">
-        <div class="svc-top"><span class="svc-no">01</span><span class="svc-of">/ 07</span></div>
-        <h3>Business Growth Advisory</h3><p>I audit your offer, funnel and numbers, find where money is leaking, and build a clear monthly growth roadmap.</p>
-        <ul><li>Business audit</li><li>Offer positioning</li><li>Growth roadmap</li></ul>
-        <span class="svc-big" aria-hidden="true">01</span>
-      </div></article>
-      <article class="svc-card" style="--i:1"><div class="svc-in">
-        <div class="svc-top"><span class="svc-no">02</span><span class="svc-of">/ 07</span></div>
-        <h3>Meta Ads</h3><p>Campaigns built for leads and sales, not likes. Pixel tracking, creative testing and disciplined scaling.</p>
-        <ul><li>Pixel tracking</li><li>Creative testing</li><li>Scaling</li></ul>
-        <span class="svc-big" aria-hidden="true">02</span>
-      </div></article>
-      <article class="svc-card" style="--i:2"><div class="svc-in">
-        <div class="svc-top"><span class="svc-no">03</span><span class="svc-of">/ 07</span></div>
-        <h3>Content Strategy</h3><p>A content calendar with hooks and scripts that builds authority and brings in buyers.</p>
-        <ul><li>Hooks & scripts</li><li>Content calendar</li><li>Instagram growth</li></ul>
-        <span class="svc-big" aria-hidden="true">03</span>
-      </div></article>
-      <article class="svc-card" style="--i:3"><div class="svc-in">
-        <div class="svc-top"><span class="svc-no">04</span><span class="svc-of">/ 07</span></div>
-        <h3>Video Editing</h3><p>Reels and ad videos with the pacing, captions and sound that stop the scroll.</p>
-        <ul><li>Reels & ads</li><li>Motion graphics</li><li>3D & animation</li></ul>
-        <span class="svc-big" aria-hidden="true">04</span>
-      </div></article>
-      <article class="svc-card" style="--i:4"><div class="svc-in">
-        <div class="svc-top"><span class="svc-no">05</span><span class="svc-of">/ 07</span></div>
-        <h3>Graphic Design</h3><p>Thumbnails, posters, carousels and brand kits that look premium and earn the click.</p>
-        <ul><li>Thumbnails</li><li>Carousels</li><li>Brand identity</li></ul>
-        <span class="svc-big" aria-hidden="true">05</span>
-      </div></article>
-      <article class="svc-card" style="--i:5"><div class="svc-in">
-        <div class="svc-top"><span class="svc-no">06</span><span class="svc-of">/ 07</span></div>
-        <h3>Web Development</h3><p>Fast landing pages and client platforms with WhatsApp lead capture built in.</p>
-        <ul><li>Landing pages</li><li>Dashboards</li><li>Lead capture</li></ul>
-        <span class="svc-big" aria-hidden="true">06</span>
-      </div></article>
-      <article class="svc-card" style="--i:6"><div class="svc-in">
-        <div class="svc-top"><span class="svc-no">07</span><span class="svc-of">/ 07</span></div>
-        <h3>UI / UX Design</h3><p>Interfaces people understand at first glance: clean, mobile-first and easy to use.</p>
-        <ul><li>Wireframes</li><li>Design systems</li><li>Mobile-first UI</li></ul>
-        <span class="svc-big" aria-hidden="true">07</span>
-      </div></article>
-    </div>
+<!-- ============ 04 PROCESS ============ -->
+<section id="process" class="section process">
+  <div class="section__head">
+    <p class="eyebrow"><span class="num">04</span> How I work</p>
+    <h2 class="h2 reveal">Four steps. <em>No guesswork.</em></h2>
   </div>
+  <ol class="steps">
+    <li class="step"><span class="step__n serif">01</span><div><h3>Audit</h3><p>I look at your offer, current ads, page and enquiries to find where money leaks.</p></div></li>
+    <li class="step"><span class="step__n serif">02</span><div><h3>Strategy</h3><p>Audience, offer, funnel and creatives planned on one page before we spend.</p></div></li>
+    <li class="step"><span class="step__n serif">03</span><div><h3>Launch</h3><p>Ads, landing page and filter form go live together, tracked properly.</p></div></li>
+    <li class="step"><span class="step__n serif">04</span><div><h3>Scale</h3><p>Weekly reports. We put more budget behind what brings qualified buyers.</p></div></li>
+    <li class="steps__line" aria-hidden="true"><i></i></li>
+  </ol>
 </section>
 
-<!-- ============ WORK ============ -->
-<section class="hwork" id="work">
-  <div class="hwork-pin">
-    <div class="wrap hwork-head">
-      <div>
-        <div class="sec-label"><span>04</span> Selected work</div>
-        <h2 class="sec-title">Work that <em>works.</em></h2>
-      </div>
-      <div class="hwork-meter"><span id="hCount">01</span> / 04<i><b id="hBar"></b></i></div>
-    </div>
-    <div class="hwork-track" id="hTrack">
-      <article class="h-card">
-        <div class="h-img"><img src="assets/w-profitparadise.jpg" alt="Profit Paradise Academy landing page" loading="lazy"></div>
-        <div class="h-info"><span>Landing page · Copywriting · UI/UX</span><h3>Profit Paradise Academy</h3><p>A premium, video-first landing page for a forex trading academy, with a lead form that connects straight to WhatsApp.</p></div>
-      </article>
-      <article class="h-card">
-        <a class="h-img" href="https://scriptedge.digital/" target="_blank" rel="noopener"><img src="assets/w-scriptedge.jpg" alt="ScriptEdge website" loading="lazy"><span class="w-open">Visit site ↗</span></a>
-        <div class="h-info"><span>Website · Platform · UI/UX</span><h3>ScriptEdge</h3><p>An affiliate-marketing learning platform: animated landing page, programmes and a member area.</p></div>
-      </article>
-      <article class="h-card">
-        <div class="h-img"><img src="assets/g-yt-banner.jpg" alt="AdHabits brand" loading="lazy"></div>
-        <div class="h-info"><span>Brand · Platform</span><h3>AdHabits Growth Platform</h3><p>Brand identity plus a client dashboard: Ads Calendar, courses, live classes and support.</p></div>
-      </article>
-      <article class="h-card h-cta">
-        <div class="h-img"><div class="h-cta-in"><span>Next project</span><h3>Yours<em>?</em></h3><button class="btn btn-lime lg" data-open-form>Start a project <span class="arr">→</span></button></div></div>
-      </article>
-    </div>
+<!-- ============ 05 ABOUT ============ -->
+<section id="about" class="section about">
+  <div class="about__media tilt-scene">
+    <img class="about__img about__img--a" src="assets/img/about_laptop.jpg" alt="Hifzur Rahman working on his laptop in a suit" loading="lazy">
+    <figure class="about__img about__img--b">
+      <img src="assets/img/award.jpg" alt="Hifzur Rahman with his Rank 2 Achiever award" loading="lazy">
+      <figcaption class="badge glass-chip"><b>Rank 2 · Achiever</b><span>Starteazy Foundation Meet 2025</span></figcaption>
+    </figure>
   </div>
-</section>
-
-<!-- ============ REELS ============ -->
-<section class="sec reels" id="reels">
-  <div class="wrap">
-    <div class="reels-head">
-      <div>
-        <div class="sec-label reveal"><span>05</span> Reels &amp; edits</div>
-        <h2 class="sec-title reveal-words">Videos that <em>stop the scroll.</em></h2>
-      </div>
-      <div class="cf-nav"><button class="cf-btn" id="cfPrev" aria-label="Previous reel">←</button><button class="cf-btn" id="cfNext" aria-label="Next reel">→</button></div>
-    </div>
-  </div>
-  <div class="cf-stage" id="cfStage">
-    <div class="cf-item reel"><div class="cf-card"><video data-src="assets/r-adhabits.mp4" poster="assets/r-adhabits.jpg" muted loop playsinline preload="none"></video><span class="snd">Tap for sound</span></div><div class="cf-cap"><span>Talking head · Brand reel</span><h3>Welcome to AdHabits</h3></div></div>
-    <div class="cf-item reel"><div class="cf-card"><video data-src="assets/r-3d.mp4" poster="assets/r-3d.jpg" muted loop playsinline preload="none"></video><span class="snd">Tap for sound</span></div><div class="cf-cap"><span>3D · Motion graphics</span><h3>Architecture explainer</h3></div></div>
-    <div class="cf-item reel"><div class="cf-card"><video data-src="assets/r-wedding.mp4" poster="assets/r-wedding.jpg" muted loop playsinline preload="none"></video><span class="snd">Tap for sound</span></div><div class="cf-cap"><span>Animation · Invitation</span><h3>"Qubool Hai" wedding invite</h3></div></div>
-    <div class="cf-item reel"><div class="cf-card"><video data-src="assets/r-lovestory.mp4" poster="assets/r-lovestory.jpg" muted loop playsinline preload="none"></video><span class="snd">Tap for sound</span></div><div class="cf-cap"><span>Storytelling · Edit</span><h3>Old-school love story</h3></div></div>
-  </div>
-  <p class="cf-hint">Swipe for more · tap the front reel for sound</p>
-
-  <div class="wrap design">
-    <h3 class="design-title reveal">Design work</h3>
-    <div class="design-grid">
-      <button class="d-card wide zoom" data-full="assets/g-yt-thumb.jpg"><img src="assets/g-yt-thumb.jpg" alt="YouTube thumbnail design" loading="lazy"><span>YouTube thumbnail</span></button>
-      <button class="d-card zoom" data-full="assets/g-cover-1.jpg"><img src="assets/g-cover-1.jpg" alt="Reel cover: Comeback series" loading="lazy"><span>Comeback series</span></button>
-      <button class="d-card zoom" data-full="assets/g-cover-4.jpg"><img src="assets/g-cover-4.jpg" alt="Reel cover: WhatsApp ads" loading="lazy"><span>WhatsApp ads</span></button>
-      <button class="d-card zoom" data-full="assets/g-cover-3.jpg"><img src="assets/g-cover-3.jpg" alt="Reel cover: Leaderboard" loading="lazy"><span>Leaderboard</span></button>
-      <button class="d-card zoom" data-full="assets/g-cover-5.jpg"><img src="assets/g-cover-5.jpg" alt="Reel cover: Start scaling" loading="lazy"><span>Start scaling</span></button>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PLATFORMS ============ -->
-<section class="platforms">
-  <div class="wrap">
-    <p class="reveal">Affiliates from <b>10+ platforms</b> run their ads with us</p>
-    <div class="plat-row reveal">
-      <span>IDP</span><span>LeadsArk</span><span>Bizgurukul</span><span>CareerFIXX</span><span>LeadsGuru</span><span>MillionaireTrack</span><span>Gyankmao</span><span>Starteazy</span><span>RichIND</span><span>Forever</span><span>Vastige</span>
-    </div>
-    <p class="fine">AdHabits is independent and is not affiliated with any of these platforms, Meta, Instagram or WhatsApp.</p>
-  </div>
-</section>
-
-<!-- ============ PROCESS ============ -->
-<section class="sec process">
-  <div class="wrap">
-    <div class="sec-label reveal"><span>06</span> How we grow you</div>
-    <h2 class="sec-title reveal-words">From first call to <em>compounding growth.</em></h2>
-    <ol class="steps" id="steps">
-      <li class="step reveal"><b>01</b><h3>Audit</h3><p>We study your offer, audience, numbers and competitors.</p></li>
-      <li class="step reveal"><b>02</b><h3>Strategy</h3><p>A clear plan: channels, content, budget and targets.</p></li>
-      <li class="step reveal"><b>03</b><h3>Create</h3><p>Landing pages, ad creatives, reels and copy, built in-house.</p></li>
-      <li class="step reveal"><b>04</b><h3>Launch</h3><p>Campaigns go live with tracking from the very first rupee.</p></li>
-      <li class="step reveal"><b>05</b><h3>Scale</h3><p>Weekly reviews. We cut what fails and scale what works.</p></li>
-    </ol>
+  <div class="about__copy">
+    <p class="eyebrow"><span class="num">05</span> About</p>
+    <h2 class="h2 reveal">The person behind <em>the avatar.</em></h2>
+    <p class="lead reveal">I'm Hifzur Rahman, known as <b>Rahman</b>, founder of AdHabits. For more than four years I've run paid ads and managed over ₹15 crore in ad spend. Now I'm in Dubai, helping real estate and service businesses get customers who are ready to buy.</p>
+    <p class="lead reveal">I also teach on stage, make AI-led content, and build the websites my ads send people to. One person, one plan, no handoffs.</p>
+    <img class="about__logo" src="assets/img/logo.svg" alt="AdHabits">
   </div>
 </section>
 
 
-<!-- ============ FAQ ============ -->
-<section class="sec faq" id="faq">
-  <div class="wrap faq-grid">
-    <div>
-      <div class="sec-label reveal"><span>07</span> Quick answers</div>
-      <h2 class="sec-title reveal-words">Before we <em>talk.</em></h2>
-    </div>
-    <div class="faq-list">
-      <details class="reveal"><summary>Who do you work with?</summary><p>Affiliate marketers, coaches, academies, local businesses and personal brands. Anyone with a real offer who wants a predictable way to get customers.</p></details>
-      <details class="reveal"><summary>Is the ad budget included in your fees?</summary><p>No. Your ad budget is paid directly to Meta from your own account, so you always stay in control of your money. Our fees cover strategy, setup, creatives and management.</p></details>
-      <details class="reveal"><summary>Can I hire you for just one service?</summary><p>Yes. Need only a landing page, a batch of reels or a content plan? That works. Most clients get the best results when strategy, content and ads work together, though.</p></details>
-      <details class="reveal"><summary>Do you guarantee results?</summary><p>No honest marketer can. What I guarantee is a clear strategy, transparent reporting and a team that obsesses over your numbers.</p></details>
-      <details class="reveal"><summary>How fast can we start?</summary><p>Usually within a few days of our first call, once your goals and assets are clear.</p></details>
-    </div>
+<!-- ============ MOMENTS ============ -->
+<section id="moments" class="section moments">
+  <div class="section__head">
+    <p class="eyebrow"><span class="num">·</span> Off the screen</p>
+    <h2 class="h2 reveal">Real work, <em>real rooms.</em></h2>
+  </div>
+  <div class="moments__row">
+    <figure class="moment tilt"><img src="assets/img/m_cafe.jpg" alt="Hifzur Rahman at a cafe" loading="lazy"></figure>
+    <figure class="moment tilt"><img src="assets/img/m_book.jpg" alt="Hifzur Rahman reading Build Don't Talk" loading="lazy"></figure>
+    <figure class="moment tilt"><img src="assets/img/stage.jpg" alt="Hifzur Rahman teaching on stage" loading="lazy"></figure>
+    <figure class="moment tilt"><img src="assets/img/m_reading.jpg" alt="Hifzur Rahman reading" loading="lazy"></figure>
+    <figure class="moment tilt"><img src="assets/img/podcast.jpg" alt="Hifzur Rahman on a podcast" loading="lazy"></figure>
   </div>
 </section>
 
 <!-- ============ CONTACT ============ -->
-<section class="contact" id="contact">
-  <div class="wrap">
-    <p class="ct-kicker reveal">Have a business to grow?</p>
-    <h2 class="ct-title"><span class="reveal-words">Let's build your</span> <em class="reveal-words">growth engine.</em></h2>
-    <button class="ct-circle" data-open-form aria-label="Book a growth call"><span>Book a growth call</span><i>↗</i></button>
-    <div class="ct-links" id="ctLinks">
-      <a class="reveal" data-link="whatsapp" target="_blank" rel="noopener"><span>WhatsApp</span><b>+91 97431 40915</b><i>↗</i></a>
-      <a class="reveal" data-link="instagram" target="_blank" rel="noopener"><span>Instagram</span><b data-handle></b><i>↗</i></a>
-      <a class="reveal" data-link="email"><span>Email</span><b data-email></b><i>↗</i></a>
+<section id="contact" class="contact">
+  <video class="contact__bg" muted loop playsinline preload="none" poster="assets/img/poster_loop.jpg" data-src="assets/video/hero_loop_720.mp4"></video>
+  <div class="contact__shade"></div>
+  <div class="contact__inner">
+    <p class="eyebrow"><span class="num">06</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow your <em>business.</em></h2>
+    <p class="lead reveal">Tell me what you sell and who you sell to. I'll reply with how I'd run your ads.</p>
+    <div class="contact__btns">
+      <a class="btn btn--lime btn--lg js-wa" href="#contact">WhatsApp me</a>
+      <a class="btn btn--ghost btn--lg js-mail" href="#contact">Email</a>
+      <a class="btn btn--ghost btn--lg js-ig" href="#contact">Instagram</a>
     </div>
   </div>
+  <footer class="footer">
+    <img src="assets/img/logo.svg" alt="AdHabits">
+    <span>© <span id="yr"></span> AdHabits · Dubai</span>
+  </footer>
 </section>
-
 </main>
 
-<footer class="footer">
-  <div class="wrap foot">
-    <span>© <span id="yr"></span> Hifzurrahman · Founder, AdHabits</span>
-    <a href="#top" class="to-top">Back to top ↑</a>
-  </div>
-  <div class="foot-stage" aria-hidden="true"><div class="foot-big" id="footBig">HIFZURRAHMAN</div></div>
-</footer>
-
-<!-- lightbox -->
-<div class="lightbox" id="lightbox" hidden><button class="lb-close" aria-label="Close">✕</button><img alt=""></div>
-
-<!-- ============ FORM POPUP ============ -->
-<div class="modal" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
-  <div class="modal-bg" data-close></div>
-  <div class="modal-card">
-    <button class="m-close" data-close aria-label="Close">✕</button>
-    <span class="m-kicker"><i class="live"></i> Replies within a few hours</span>
-    <h3 id="mTitle">Let's grow your business</h3>
-    <p class="m-sub">Tell me a little about your business. You'll be connected with me directly on WhatsApp.</p>
-    <form id="leadForm" novalidate>
-      <div class="row2">
-        <label>Your name<input name="name" autocomplete="name" placeholder="e.g. Rahul Sharma" required></label>
-        <label>WhatsApp number<div class="phone"><span>+91</span><input name="phone" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit number" required></div></label>
-      </div>
-      <label>Business / brand name<input name="biz" placeholder="e.g. Sharma Fitness" required></label>
-      <fieldset><legend>What do you need?</legend>
-        <div class="chips multi">
-          <label><input type="checkbox" name="svc" value="Growth strategy" checked><span>Growth strategy</span></label>
-          <label><input type="checkbox" name="svc" value="Meta Ads"><span>Meta Ads</span></label>
-          <label><input type="checkbox" name="svc" value="Content strategy"><span>Content</span></label>
-          <label><input type="checkbox" name="svc" value="Video editing"><span>Video editing</span></label>
-          <label><input type="checkbox" name="svc" value="Graphic design"><span>Graphics</span></label>
-          <label><input type="checkbox" name="svc" value="Website / landing page"><span>Website</span></label>
-          <label><input type="checkbox" name="svc" value="UI/UX design"><span>UI/UX</span></label>
-        </div>
-      </fieldset>
-      <fieldset><legend>Monthly marketing budget</legend>
-        <div class="chips">
-          <label><input type="radio" name="budget" value="Under ₹10k" checked><span>Under ₹10k</span></label>
-          <label><input type="radio" name="budget" value="₹10k–50k"><span>₹10k–50k</span></label>
-          <label><input type="radio" name="budget" value="₹50k+"><span>₹50k+</span></label>
-        </div>
-      </fieldset>
-      <p class="form-err" id="formErr" role="alert"></p>
-      <button class="btn btn-lime lg full" type="submit">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg>
-        Continue on WhatsApp
-      </button>
-    </form>
-  </div>
-</div>
-
-<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
