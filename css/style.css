@@ -246,12 +246,12 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var
   .nav__links { display: none; }
   .hero { height: auto; min-height: 0; display: flex; flex-direction: column; padding-bottom: 70px; }
   .nav { top: 10px; left: 12px; right: 12px; padding: 8px 8px 8px 18px; }
-  .hero__stage { position: relative; inset: auto; height: 62svh; min-height: 420px; width: 100%; margin-top: 0; }
-  .hero__video { object-position: 36% 50%; }
-  .hero__stage::after { background: linear-gradient(180deg, rgba(7,7,8,.6) 0%, rgba(7,7,8,0) 18%, rgba(7,7,8,0) 55%, rgba(7,7,8,1) 100%); }
+  .hero__stage { position: relative; inset: auto; width: 100%; aspect-ratio: 16 / 9; height: auto; min-height: 0; margin-top: 72px; }
+  .hero__video { object-position: 50% 50%; }
+  .hero__stage::after { background: linear-gradient(180deg, rgba(7,7,8,.35) 0%, rgba(7,7,8,0) 12%, rgba(7,7,8,0) 80%, rgba(7,7,8,.9) 100%); }
   .hero__shade { display: none; }
-  .hero__controls { top: 74px; bottom: auto; right: 12px; }
-  .hero__copy { position: relative; right: auto; top: auto; transform: none; width: auto; margin: -150px 14px 80px; }
+  .hero__controls { top: calc(72px + 56.25vw + 10px); bottom: auto; right: 14px; }
+  .hero__copy { position: relative; right: auto; top: auto; transform: none; width: auto; margin: 64px 14px 80px; }
   .moments__row { overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--pad) 20px; margin: 0 calc(-1 * var(--pad)); }
   .moment { width: 76vw; height: auto; aspect-ratio: 3 / 4; scroll-snap-align: center; } .moment:nth-child(odd) { margin-top: 0; }
   .moment img { width: 100%; height: 100%; object-fit: cover; }
